@@ -1,0 +1,33 @@
+id,subject,body
+H-001,Set up single sign-on with Okta,How do I set up single sign-on with Okta for our team?
+H-002,Webhook signature check,How do I check the webhook signature? Which header holds it?
+H-003,CSV import fails on dates,The CSV import fails on the date column. Which date format does the import need?
+H-004,Reset my password,The password reset email never came. How do I reset my password?
+H-005,Invoice with VAT number,How do I add our VAT number to the invoice?
+H-006,Remove a team member who left,A colleague left. How do I remove the team member and keep their notes?
+H-007,Partnership,We run a podcast and would like to talk about sponsorship.
+H-008,SAML single sign-on,We need SAML single sign-on. Where do I enter the identity provider metadata?
+H-009,Webhook retries,"If our server is down, does the webhook retry? How many retries are there?"
+H-010,CSV import error row 14,CSV import stops with an error at row 14 and does not say why.
+H-011,Password reset link expired,My password reset link says it expired.
+H-012,Download old invoices,Where can I download an invoice from last year?
+H-013,Transfer notes from a former member,Can I transfer the notes of a team member who left to someone else?
+H-014,Thank you,Your support person was lovely today.
+H-015,Okta SSO login loop,"After turning on single sign-on with Okta, users go round in a login loop."
+H-016,Webhook not firing,The webhook is not firing when an invoice is paid.
+H-017,Import contacts with tags,Can a CSV import set tags on contacts?
+H-018,Change password,Where do I change my password?
+H-019,Invoice to another address,Please send the invoice to our accounting address.
+H-020,Removed member notes missing,I removed a team member and their notes are gone. Can I transfer them back?
+H-021,Office visit,Do you have an office in Lisbon we could visit?
+H-022,Single sign-on for contractors,Can contractors skip single sign-on and use a password?
+H-023,Test a webhook,Is there a way to send a test webhook to my server?
+H-024,CSV import duplicates,The CSV import made duplicate contacts. Can the import update contacts instead?
+H-025,Password reset for a colleague,Can an admin reset the password of a colleague?
+H-026,Invoice VAT is wrong,The invoice shows the wrong VAT rate.
+H-027,Azure single sign-on,Is single sign-on with Azure supported? I cannot find the setup steps.
+H-028,Webhook signature mismatch,The webhook signature does not match what my server computes.
+H-029,Undo a CSV import,I ran a CSV import with the wrong file. How do I undo the import?
+H-030,Force single sign-on,How can I force single sign-on for everyone in the team?
+H-031,Duplicate webhook events,We receive the same webhook event twice. Is there an event id?
+H-032,SAML certificate expired,Our SAML certificate expired and single sign-on stopped. How do I replace the certificate?

@@ -1,0 +1,8 @@
+id,title,body
+A-1,Reset or change your password,"To reset your password, choose Forgot password on the login page. The reset link arrives by email and expires after one hour. To change your password, open Profile and choose Change password. An admin can send a password reset link to a colleague from the Members page."
+A-2,Download invoices and add your VAT number,Every invoice is listed under Billing. Choose Download next to an invoice. Add a VAT number and a billing address under Billing details; new invoices show the VAT rate for your country. An invoice can also be sent to a second email address.
+A-3,Add contacts,"Add a contact with the plus button. You can type a name, email and tags. You can also bring contacts in from a CSV file."
+A-4,Invite your team,Open Members and choose Invite. Each team member gets an email with a link.
+A-5,Write and share notes,Create a note with N. Share notes with your team or with a link.
+A-6,API keys,Create an API key under Developer settings. Send the key in the Authorization header.
+A-7,Change your plan,Owners can move between plans under Billing. Changes apply from the next billing period.
