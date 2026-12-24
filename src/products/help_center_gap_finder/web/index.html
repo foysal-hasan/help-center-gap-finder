@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help center gap finder</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="gaps.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <a class="home" href="/" aria-label="All products">◂</a><strong>Help center gap finder</strong>
+  <div class="who" id="who"></div>
+</header>
+<p id="message" role="status" aria-live="polite"></p>
+<main class="desk">
+  <aside aria-label="Analyses">
+    <button id="new" type="button" class="main">New analysis</button>
+    <ul id="analyses" class="picks"></ul>
+    <button id="older" type="button" class="link" hidden>Show older</button>
+  </aside>
+  <section id="start" class="wide" hidden>
+    <h1>Which articles are your customers asking for?</h1>
+    <p>Add an export of your tickets and one of your help articles. Tickets are grouped by topic, and each topic is compared with your articles. English only.</p>
+    <form id="upload" class="stack">
+      <label>Name <input name="name" maxlength="100" placeholder="May tickets"></label>
+      <label>Tickets CSV <input type="file" name="tickets" accept=".csv,text/csv" required><small>Columns: id, subject, body. Up to 2,000 tickets.</small></label>
+      <label>Articles CSV <input type="file" name="articles" accept=".csv,text/csv" required><small>Columns: id, title, body. Up to 2,000 articles.</small></label>
+      <div class="row"><button class="main">Find gaps</button><button type="button" id="sample">Use an example company</button></div>
+    </form>
+  </section>
+  <section id="results" aria-label="Topics" hidden>
+    <h1 id="title"></h1>
+    <p id="summary" class="soft"></p>
+    <p id="notice" class="note" hidden></p>
+    <div id="ledger">
+      <div class="scroll"><table>
+        <thead><tr><th scope="col">Topic</th><th scope="col">Tickets</th><th scope="col">Help center</th><th scope="col">Work</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table></div>
+      <button id="more-topics" type="button" class="link" hidden>Show more topics</button>
+      <form id="search" class="row"><label>Is there an article about… <input name="query" minlength="2" maxlength="500" required placeholder="customer cannot log in"></label><button>Search articles</button></form>
+      <p id="search-notice" class="note" hidden></p>
+      <ol id="found" aria-live="polite"></ol>
+      <details id="loose" hidden><summary></summary><ul></ul><button id="more-loose" type="button" class="link" hidden>Show more tickets</button></details>
+    </div>
+    <div class="row"><button id="delete" type="button">Delete analysis</button></div>
+  </section>
+  <section id="detail" tabindex="-1" aria-label="Topic details" hidden></section>
+</main>
+</body>
+</html>
